@@ -1,0 +1,16 @@
+Dirt Happens Mobile Detailing — image credits
+
+Client's own photos
+All work photos (hero, gallery, "Justin" section, quote section) and the logo
+are Justin's own, from his Facebook page / the files he supplied.
+
+Stock photo (used once, in the "SxS, UTVs and off road" section only)
+- Mud-covered side-by-side on a forest trail
+  Photographer: Nathaniel Hutcheson
+  Source: https://unsplash.com/photos/a-man-driving-a-vehicle-on-a-muddy-trail-czFeMTU3gaw
+  License: Unsplash License (free to use) — https://unsplash.com/license
+  File: img/utv-mud-640.webp, img/utv-mud-1200.webp
+  Replace it with one of Justin's own SxS / UTV jobs as soon as he has one.
+
+Font
+- Archivo (variable), by Omnibus-Type, SIL Open Font License 1.1 — fonts/archivo.woff2
